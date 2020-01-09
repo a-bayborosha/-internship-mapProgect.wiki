@@ -5,7 +5,7 @@ Welcome to the -internship-mapProgect wiki!
 Used Technologies:
 1. Visual Studio Code
 2. Git
-
+3. Command Line utilities for playing text processing
 
 Used Libraries:
 1. React JS
@@ -14,4 +14,3 @@ Used Libraries:
 
 Languages:
 1.JavaScript
-2.Regex
